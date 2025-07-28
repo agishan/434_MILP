@@ -1,0 +1,2 @@
+policy,total_cost,average_daily_cost,total_orders,total_stockouts,peak_inventory_value,average_inventory_value,runtime_seconds,simulation_days,skus_processed
+EOQ,427990068.20253444,14266335.606751148,891,580,3079682.7976916335,2191422.001478987,119.72499966621399,30,1203

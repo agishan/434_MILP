@@ -1,0 +1,14 @@
+# Global parameters for simulation
+lead_time_days: 1
+safety_stock_days: 14          # days of demand held as reserve
+ordering_cost_F: 13.33        # CAD per PO raised
+transport_cost_T: 200         # CAD per pallet shipped
+pallet_capacity_U: 1000000    # m³
+holding_cost_rate: 0.25       # per dollar of inventory per year
+expiry_days: 1095             # 3 years
+discount_rate: 0.05           # for NPV if needed
+
+# Solver settings
+mip_time_limit: 300           # 5 minutes in seconds
+mip_gap: 0.01                # 1% optimality gap
+mip_horizon: 14              # 14-day look-ahead window
