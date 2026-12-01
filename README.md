@@ -14,23 +14,25 @@ Each policy runs through the same simulated demand, and the run reports cost and
 ```
 cmh_inventory_sim/
 ├── data/                 synthetic SKU and demand data
+├── config.yaml           simulation and cost settings
 ├── cmh_inventory_sim/
 │   ├── policies/         EOQ and MIP ordering policies
 │   ├── models/           Gurobi MIP model
-│   ├── simulation/       simulation engine and KPI metrics
-│   └── scenarios/        scenario definitions
+│   └── simulation/       day-by-day inventory simulation engine
+├── scenarios/            scenario definitions
 ├── scripts/run_scenarios.py
+├── run_all.py
 └── analysis/plot_kpis.ipynb
 ```
 
 ## Running it
 
-Requires Python and a Gurobi license.
+Requires Python with pandas, NumPy, PyYAML, and `gurobipy` (with a Gurobi license).
 
 ```bash
 cd cmh_inventory_sim
-pip install -r requirements.txt
-python scripts/run_scenarios.py
+pip install pandas numpy pyyaml gurobipy
+python run_all.py
 ```
 
 Built for MSE 434 at the University of Waterloo.
